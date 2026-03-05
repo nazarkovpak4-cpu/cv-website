@@ -188,6 +188,15 @@ border:none;
   color: var(--text);
   opacity: 0.8;
 }
+/* hover ефект для блоків */
+header, section, footer{
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+header:hover, section:hover, footer:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
 
 .comment-body{
   white-space: pre-line;
