@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Назарій Ковпак</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark">
+
+<header>
+    <h1>Назарій Ковпак</h1>
+    <p><strong>Студент спеціальності: Кібербезпека та захист інформації</strong></p>
+    <p>Телефон: +380 95 679 98 72</p>
+    <p>Email: nazarkovpak4@gmail.com</p>
+
+    <!-- кнопка теми -->
+    <button id="themeToggle">Тема</button>
+</header>
+
+<hr>
+
+<section>
+    <h2>Про мене</h2>
+    <p>
+        Студент другого курсу спеціальності «Кібербезпека та захист інформації».
+        Маю досвід роботи з HTML, Python, C#, базами даних та Cisco Packet Tracer.
+        Також маю понад 5 років досвіду у сфері графічного дизайну, працював над
+        комерційними проєктами, створенням логотипів, банерів та дизайном для соцмереж.
+        Постійно розвиваюсь у напрямку ІТ та дизайну.
+    </p>
+</section>
+
+<section>
+    <h2>Освіта</h2>
+    <ul>
+        <li>2026 — теперішній час: студент спеціальності «Кібербезпека та захист інформації»</li>
+        <li>Закінчив Ліцей №75 імені Лесі Українки з поглибленим вивченням англійської мови</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Навички</h2>
+    <ul>
+        <li>HTML (базова верстка сторінок)</li>
+        <li>Python</li>
+        <li>C#</li>
+        <li>MySQL / phpMyAdmin</li>
+        <li>Cisco Packet Tracer (мережі)</li>
+        <li>Photoshop, Illustrator / графічний дизайн</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Досвід роботи</h2>
+    <p>
+        Займаюсь графічним дизайном понад 5 років, маю комерційний досвід.
+        Виконував проєкти для соціальних мереж та особистих клієнтів.
+    </p>
+
+    <ol>
+        <li>Створення веб-сайтів на HTML + PHP</li>
+        <li>Розробка баз даних MySQL</li>
+        <li>Моделювання комп’ютерних мереж</li>
+    </ol>
+</section>
+
+<!-- БЛОК КОМЕНТАРІВ (з сервера) -->
+<section>
+    <h2>Коментарі попередніх роботодавців</h2>
+    <div id="commentsList">Завантаження коментарів...</div>
+</section>
+
+<section>
+    <h2>Мови</h2>
+    <ul>
+        <li>Українська — рідна</li>
+        <li>Англійська — B1</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Контакти</h2>
+    <p>Email: nazarkovpak4@gmail.com</p>
+    <p>Телефон: +380 95 679 98 72</p>
+    <button id="openFeedback">Зворотній зв'язок</button>
+</section>
+
+<footer>
+
+    <hr>
+
+    <p>© 2026 Назарій Ковпак</p>
+
+    <!-- localStorage -->
+    <p><strong>Дані браузера:</strong></p>
+    <div id="storageInfo"></div>
+
+</footer>
+
+<!-- МОДАЛЬНА ФОРМА -->
+<div id="feedbackModal" class="modal hidden">
+
+    <div class="modal-content">
+
+        <button id="closeModal">✖</button>
+
+        <h2>Зворотній зв'язок</h2>
+
+        <form
+        action="https://formspree.io/f/mzdankvg"
+        method="POST"
+        id="feedbackForm"
+        >
+
+            <label>
+                Ім’я
+                <input type="text" name="name" required>
+            </label>
+
+            <label>
+                Email
+                <input type="email" name="email" required>
+            </label>
+
+            <label>
+                Телефон
+                <input type="tel" name="phone" required>
+            </label>
+
+            <label>
+                Повідомлення
+                <textarea name="message"></textarea>
+            </label>
+
+            <button type="submit">Відправити</button>
+
+        </form>
+
+        <p id="formStatus"></p>
+
+    </div>
+
+</div>
+
+<script>
+window.VARIANT_NUMBER = 1; 
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
